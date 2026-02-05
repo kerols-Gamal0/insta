@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # insta
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Instgram_screen
+>>>>>>> 9dec0423ac1e0d7a00f441c2046a0853a009134b
